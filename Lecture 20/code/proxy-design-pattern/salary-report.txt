@@ -1,0 +1,5 @@
+Confidential Salary Report
+
+Employee A: Rs. 50,000
+Employee B: Rs. 75,000
+Employee C: Rs. 90,000
